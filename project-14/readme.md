@@ -1,4 +1,4 @@
-# ⚙️ CI/CD Pipeline with Jenkins | Ansible | Artifactory | SonarQube | PHP
+#  CI/CD Pipeline with Jenkins | Ansible | Artifactory | SonarQube | PHP
 
 ![Jenkins](https://img.shields.io/badge/Jenkins-CI%2FCD-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-Automation-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
