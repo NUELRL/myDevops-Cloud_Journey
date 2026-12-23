@@ -12,6 +12,8 @@ APP_DIR="/opt/tooling"
 WEB_ROOT="/var/www/html"
 
 # Cloud SQL configuration
+
+# This is just for learning purposes; I would never hardcode sensitive info in startup scripts
 DB_HOST="34.35.102.76"
 DB_NAME="tooling"
 DB_USER="tooling_app"
