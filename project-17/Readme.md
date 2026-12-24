@@ -289,7 +289,7 @@ resource "google_compute_firewall" "allow_bastion_ssh" {
 
 The bastion sits in the first public subnet. The `access_config` block gives it an external IP, so the application servers do not need one.
 
-![](./images/17.jpg) 
+![](./images/18.jpg) 
 
 ```hcl
 resource "google_compute_instance" "bastion" {
